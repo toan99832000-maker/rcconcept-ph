@@ -854,13 +854,13 @@ body,button,input,textarea,select{font-family:"Manrope",sans-serif}
         <details class="opt" hidden><summary>+ Ibang Viber number (optional)</summary>
           <div class="field" id="f-line"><input id="o-line" name="line" autocomplete="off" placeholder="Viber number mo"></div>
         </details>
-        <p class="st"><i>3</i>Paraan ng pagbabayad</p><div class="pays" role="radiogroup" aria-label="Paraan ng pagbabayad">
-        <label class="pay"><input type="radio" name="pay" value="Bank transfer" checked><span>Bank transfer</span></label>
-        <label class="pay"><input type="radio" name="pay" value="COD"><span>Cash on delivery (COD)</span></label>
+        <p class="st"><i>3</i>Paraan ng pagbabayad</p><div class="pays" style="grid-template-columns:1fr" role="radiogroup" aria-label="Paraan ng pagbabayad">
+        
+        <label class="pay"><input type="radio" name="pay" value="COD" checked><span>Cash on delivery (COD)</span></label>
       </div><button class="btn btn-buy btn-wide pulse" type="submit"><svg><use href="#i-cart"/></svg>Umorder na · <span id="buy-price">₱1,590</span></button>
         <p class="ferr" id="o-err" role="alert" hidden></p>
         <p class="note" id="buy-note"></p>
-        <ul class="trust"><li>Install link + USB</li><li>Bank transfer o COD</li><li>Tatawag muna bago ipadala</li></ul>
+        <ul class="trust"><li>Install link + USB</li><li>Cash on delivery (COD)</li><li>Tatawag muna bago ipadala</li></ul>
       </form></div></div>
       <a class="consult js-line" href="#order"><svg><use href="#i-vb"/></svg><span><b>May tanong bago umorder? Mag-Viber, libre ang konsulta</b><small>Hindi sigurado kung aling package ang bagay sa iyo, o kung puwede sa SketchUp version mo? Itanong lang</small></span></a>
     </div>
@@ -873,7 +873,7 @@ body,button,input,textarea,select{font-family:"Manrope",sans-serif}
       </div>
       <p class="ty-stat" id="ty-stat" role="status"><i></i><span>Ipinapadala ang order sa shop…</span></p>
       <ol class="ty-steps">
-        <li><div><b>Mag-Viber at ipadala ang order code</b>Kumpirmahin ang package at paraan ng pagbabayad (bank transfer / COD)</div></li>
+        <li><div><b>Mag-Viber at ipadala ang order code</b>Kumpirmahin ang package at delivery address (COD)</div></li>
         <li><div><b>Kunin ang install link</b>Ipapadala namin sa Viber ang install link ng package na pinili mo</div></li>
         <li><div><b>Ihahatid ang USB sa bahay</b>Ibibigay ang tracking number sa Viber · Bago ipadala, tatawag muna kami sa <span id="ty-phone" class="lineid"></span></div></li>
       </ol>
@@ -938,7 +938,7 @@ body,button,input,textarea,select{font-family:"Manrope",sans-serif}
   </section>
   <section class="blk pad xen">
     <div class="blk-title"><h2>Ano ang makukuha mo pag umorder?</h2></div>
-<ol class="sau"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h4l2 6-3 2a14 14 0 0 0 8 8l2-3 6 2v4a3 3 0 0 1-3 3A20 20 0 0 1 6 7a3 3 0 0 1 3-3z"/><path class="c" d="M20 5a8 8 0 0 1 7 7"/></svg><div><b>Tatawag muna kami bago ipadala</b><p>Iche-check ang package at address, at sasabihin ang shipping fee at araw ng padala bago ipadala</p></div></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M11 27h10M16 22v5"/><path class="c" d="M16 10v7m-3-3 3 3 3-3"/></svg><div><b>Install link sa Viber</b><p>Ipapadala namin ang install link ng package na pinili mo</p></div></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="3"/><path class="c" d="M21 13h8v7h-8z"/><path d="M7 16.500h.01"/></svg><div><b>USB na ihahatid sa bahay</b><p>Tracking number sa Viber. Bank transfer o cash on delivery (COD)</p></div></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17v-2a11 11 0 0 1 22 0v2"/><rect x="3" y="17" width="6" height="8" rx="2"/><rect x="23" y="17" width="6" height="8" rx="2"/><path class="c" d="M26 25c0 3-4 4-8 4"/></svg><div><b>Hindi ma-install? Mag-message lang</b><p>Tutulungan ka namin sa Viber o Messenger hanggang magamit mo</p></div></li></ol>
+<ol class="sau"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h4l2 6-3 2a14 14 0 0 0 8 8l2-3 6 2v4a3 3 0 0 1-3 3A20 20 0 0 1 6 7a3 3 0 0 1 3-3z"/><path class="c" d="M20 5a8 8 0 0 1 7 7"/></svg><div><b>Tatawag muna kami bago ipadala</b><p>Iche-check ang package at address, at sasabihin ang shipping fee at araw ng padala bago ipadala</p></div></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M11 27h10M16 22v5"/><path class="c" d="M16 10v7m-3-3 3 3 3-3"/></svg><div><b>Install link sa Viber</b><p>Ipapadala namin ang install link ng package na pinili mo</p></div></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="3"/><path class="c" d="M21 13h8v7h-8z"/><path d="M7 16.500h.01"/></svg><div><b>USB na ihahatid sa bahay</b><p>Tracking number sa Viber. Cash on delivery (COD)</p></div></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17v-2a11 11 0 0 1 22 0v2"/><rect x="3" y="17" width="6" height="8" rx="2"/><rect x="23" y="17" width="6" height="8" rx="2"/><path class="c" d="M26 25c0 3-4 4-8 4"/></svg><div><b>Hindi ma-install? Mag-message lang</b><p>Tutulungan ka namin sa Viber o Messenger hanggang magamit mo</p></div></li></ol>
   </section>
   <section class="blk pad">
     <div class="blk-title"><h2>Mga madalas itanong</h2></div>
@@ -949,7 +949,7 @@ body,button,input,textarea,select{font-family:"Manrope",sans-serif}
       <details><summary>Ano ang dapat gawin bago ang actual na pagputol?</summary><p>I-set ang machine, tool at sukat ng board ayon sa shop mo, at laging mag-test cut muna ng maliit na cabinet bago ang production. May ilang design na may curved o slatted parts na kailangang gawin nang hiwalay</p></details>
       <details><summary>Kailangan bang bumili ng credits para sa AI Render?</summary><p>Hindi kailangang bumili ng credits sa shop. Nagre-render ito sa Google Flow gamit ang sarili mong Google account, kaya limit ng account mo ang susundin. Kailangan ng internet</p></details>
       <details><summary>Magkano ang shipping at kailan ipapadala?</summary><p>Sasabihin namin ang shipping fee at araw ng padala sa tawag, bago ipadala ang order</p></details>
-      <details><summary>Paano magbayad?</summary><p>Bank transfer o cash on delivery (COD). Tatawag muna kami bago ipadala</p></details>
+      <details><summary>Paano magbayad?</summary><p>Cash on delivery (COD). Tatawag muna kami bago ipadala</p></details>
     </div>
   </section>
 
@@ -1021,7 +1021,7 @@ body,button,input,textarea,select{font-family:"Manrope",sans-serif}
     let orderText = "";
     const P = { rc: { name: "RC Concept", price: 1590, note: "862 furniture designs · Install link + USB", sheet: "RC Concept PH 1590 link+USB" }, cnc: { name: "RC Concept + NBH", price: 2390, note: "Design + CNC production · Install link + USB", sheet: "RC Concept + NBH PH 2390 link+USB" }, full: { name: "RC Concept + NBH + AI Render", price: 3190, note: "Design + production + render · Install link + USB", sheet: "RC Concept + NBH + AI Render PH 3190 link+USB" } };
     document.querySelectorAll("[data-pkg]").forEach((a) => a.addEventListener("click", () => { const r = document.getElementById("pkg-" + a.dataset.pkg); r.checked = true; r.dispatchEvent(new Event("change")); }));
-    const pay = () => (document.querySelector('input[name="pay"]:checked') || {}).value || "Bank transfer";
+    const pay = () => (document.querySelector('input[name="pay"]:checked') || {}).value || "COD";
     const pkg = () => document.querySelector('input[name="pkg"]:checked').value;
     const syncPkg = () => {
       const k = P[pkg()];
@@ -1052,7 +1052,7 @@ body,button,input,textarea,select{font-family:"Manrope",sans-serif}
       const k = pkg(), K = P[k];
       let code = "RC" + Date.now().toString(36).toUpperCase().slice(-6);
       const order = { code, product: K.name, qty: 1, price: K.price, total: K.price, currency: "PHP",
-        name, phone, address: addr, note: ["RC CONCEPT", "Nuoc: PH", K.sheet, "Thanh toan: " + (pay() === "COD" ? "COD" : "chuyen khoan"), line ? "Viber: " + line : ""].filter(Boolean).join(" · "),
+        name, phone, address: addr, note: ["RC CONCEPT", "Nuoc: PH", K.sheet, "Thanh toan: " + "COD", line ? "Viber: " + line : ""].filter(Boolean).join(" · "),
         form: "th_combo", source: UTM.source, campaign: UTM.campaign, lang: "fil", created_at: new Date().toISOString() };
       sending = true;
       // Hiện trang cảm ơn NGAY, gửi Sheet chạy nền (Apps Script mất ~10s).
